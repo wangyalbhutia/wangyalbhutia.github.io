@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wangyal Dorjee Bhutia — Data Analyst | Python, SQL &amp; Business Analytics</title>
+  <meta name="description" content="Portfolio of Wangyal Dorjee Bhutia, final-year B.E. CSE student and aspiring Data Analyst skilled in Python, SQL, Pandas, Power BI and business analytics. Creator of FinSight AI." />
+  <meta name="author" content="Wangyal Dorjee Bhutia" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Wangyal Dorjee Bhutia — Data Analyst Portfolio" />
+  <meta property="og:description" content="Python, SQL & Business Analytics. FinSight AI: 463 transactions analysed, 6 subscriptions found, dashboard sped up from 19.1s to 240ms." />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1220'/%3E%3Ctext x='50' y='66' font-size='46' font-family='Arial' font-weight='bold' fill='%232dd4bf' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Wangyal Dorjee Bhutia","jobTitle":"Data Analyst","email":"wangyal.d.bhutia10@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Gangtok","addressRegion":"Sikkim","addressCountry":"IN"},"sameAs":["https://github.com/wangyalbhutia","https://www.linkedin.com/in/wangyal-bhutia-9477762b8/"]}
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-orbs" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="Wangyal Dorjee Bhutia — home">W<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme" title="Switch theme">☀️</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <p class="availability"><span class="pulse-dot"></span> Open to entry-level Data Analyst roles</p>
+        <h1>Hi, I'm <span class="gradient-text">Wangyal Dorjee Bhutia</span></h1>
+        <h2 class="typed-line">I turn raw data into <span id="typedWord">clear insights</span><span class="caret" aria-hidden="true">|</span></h2>
+        <p class="hero-role">Data Analyst &nbsp;|&nbsp; Python, SQL &amp; Business Analytics</p>
+        <p class="hero-summary">Final-year B.E. Computer Science and Engineering student (2027) focused on Data Analytics, Python, and SQL. I built and deployed <strong>FinSight AI</strong> to analyse real-world financial data, spot spending trends, and present insights on interactive dashboards.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View my projects</a>
+          <a class="btn btn-ghost" href="resume.html">📄 View résumé</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/wangyalbhutia" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/wangyal-bhutia-9477762b8/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://finsight-ai-wangzz.vercel.app" target="_blank" rel="noopener">FinSight live demo ↗</a>
+          <button class="copy-email" id="copyEmail" type="button">Copy email</button>
+        </div>
+        <p class="hero-meta">📍 Gangtok, Sikkim &nbsp;·&nbsp; 🎓 B.E. CSE 2027 &nbsp;·&nbsp; ✉️ wangyal.d.bhutia10@gmail.com</p>
+      </div>
+
+      <aside class="hero-panel reveal" aria-label="Profile highlights">
+        <div class="panel-head">
+          <div class="avatar" aria-hidden="true">WB</div>
+          <div>
+            <strong>Wangyal Dorjee Bhutia</strong>
+            <small>Excel Engineering College (Autonomous) · Anna University</small>
+          </div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><strong><span class="counter" data-target="7.67" data-decimals="2">0</span></strong><small>CGPA / 10</small></div>
+          <div class="stat"><strong><span class="counter" data-target="3">0</span></strong><small>Internships</small></div>
+          <div class="stat"><strong><span class="counter" data-target="3">0</span></strong><small>Projects</small></div>
+          <div class="stat"><strong><span class="counter" data-target="463">0</span></strong><small>Transactions analysed</small></div>
+        </div>
+        <div class="panel-chart">
+          <div class="chart-head">
+            <strong>FinSight AI — dashboard query speed</strong>
+            <button class="mini-btn" id="replayChart" type="button">↻ Replay</button>
+          </div>
+          <div class="bar-row"><span>Before</span><div class="bar-track"><div class="bar bar-before" data-width="100"></div></div><b>19.1s</b></div>
+          <div class="bar-row"><span>After SQL</span><div class="bar-track"><div class="bar bar-after" data-width="6"></div></div><b>240ms</b></div>
+          <small>~80× faster on 49,000 rows by switching to SQL aggregations.</small>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <p class="eyebrow reveal">About me</p>
+      <h2 class="section-title reveal">Data first. <span class="gradient-text">Insights that people can act on.</span></h2>
+      <div class="about-grid">
+        <div class="card reveal">
+          <p>I'm a final-year B.E. Computer Science and Engineering student at Excel Engineering College (Autonomous), Anna University, graduating in 2027 with a CGPA of 7.67/10. My focus is <strong>Data Analytics with Python and SQL</strong> — cleaning messy data, exploring trends, and building dashboards that make decisions easier.</p>
+          <p>Through internships at <strong>Sclaria</strong>, <strong>Capabl India</strong> and <strong>NIELIT Gangtok</strong>, and projects like FinSight AI, I've practised the full workflow: data cleaning → exploratory analysis → forecasting and anomaly detection → clear reporting.</p>
+        </div>
+        <div class="card reveal">
+          <h3>What I do</h3>
+          <ul class="check-list">
+            <li>Exploratory data analysis (EDA) &amp; data cleaning</li>
+            <li>SQL querying, aggregation &amp; reporting</li>
+            <li>Forecasting &amp; anomaly detection with scikit-learn</li>
+            <li>Interactive dashboards &amp; business insights</li>
+            <li>Applied AI: LLMs, RAG &amp; AI agents</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <p class="eyebrow reveal">Technical skills</p>
+      <h2 class="section-title reveal">My <span class="gradient-text">toolkit</span></h2>
+      <div class="skill-tools reveal">
+        <input type="search" id="skillSearch" placeholder="Search a skill… try “SQL” or “Pandas”" aria-label="Search skills" />
+        <p class="skill-count" id="skillCount" aria-live="polite"></p>
+      </div>
+      <div class="skills-grid" id="skillsGrid">
+        <article class="card skill-card reveal" data-skills="python sql javascript html css">
+          <h3>💻 Languages</h3>
+          <div class="chips"><span>Python</span><span>SQL</span><span>JavaScript (basic)</span><span>HTML/CSS</span></div>
+        </article>
+        <article class="card skill-card reveal" data-skills="pandas numpy scikit-learn eda exploratory data analysis data cleaning forecasting anomaly detection">
+          <h3>📊 Data Analysis &amp; Libraries</h3>
+          <div class="chips"><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>EDA</span><span>Data Cleaning</span><span>Forecasting</span><span>Anomaly Detection</span></div>
+        </article>
+        <article class="card skill-card reveal" data-skills="postgresql mysql sqlite excel power bi tableau databases bi">
+          <h3>🗄️ Databases &amp; BI Tools</h3>
+          <div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>Excel</span><span>Power BI</span><span>Tableau</span></div>
+        </article>
+        <article class="card skill-card reveal" data-skills="git github fastapi next.js llm rag ai agents">
+          <h3>🛠️ Other Tools</h3>
+          <div class="chips"><span>Git</span><span>GitHub</span><span>FastAPI (basic)</span><span>Next.js (basic)</span><span>LLMs &amp; RAG</span></div>
+        </article>
+      </div>
+      <p class="empty-note" id="skillEmpty" hidden>No skill matches that search — try “Python”, “SQL” or “Power BI”.</p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section container" id="experience">
+      <p class="eyebrow reveal">Internships &amp; experience</p>
+      <h2 class="section-title reveal">Where I've <span class="gradient-text">worked &amp; learned</span></h2>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="card">
+            <div class="card-top"><h3>Data Analyst Intern — Sclaria</h3><span class="date-pill">Dec 2026 – Feb 2027 · Remote</span></div>
+            <p class="muted">Project-Based Internship · Intern ID: SCL-2026-02804</p>
+            <ul>
+              <li>Working on guided, project-based data analysis tasks using real datasets with regular mentor feedback.</li>
+              <li>Applying data cleaning, trend analysis, and reporting workflows to turn raw data into clear insights.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="card">
+            <div class="card-top"><h3>Agentic AI Intern — Capabl India</h3><span class="date-pill">2 months · Issued Oct 2026</span></div>
+            <p class="muted">Agentic AI Saksham Program · Project-Based Applied AI Residency · Cert. No.: CPBL26PI1176</p>
+            <ul>
+              <li>Completed a 2-month project-based applied AI internship with structured mentor reviews.</li>
+              <li>Built a Recruiter AI Agent project to match resumes with job descriptions using structured data retrieval.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="card">
+            <div class="card-top"><h3>Artificial Intelligence Intern — NIELIT, Gangtok</h3><span class="date-pill">Jun 2026 – Aug 2026 · Gangtok</span></div>
+            <p class="muted">8 Jun 2026 – 8 Aug 2026 · Cert. No.: NIELIT/GTK/INTERN/26-27/01/01</p>
+            <ul>
+              <li>Completed structured training in Artificial Intelligence and Python at NIELIT Gangtok Centre (MeitY, Govt. of India).</li>
+              <li>Practised data preprocessing, exploratory data analysis (EDA), and visualisation workflows using Pandas.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <p class="eyebrow reveal">Projects</p>
+      <h2 class="section-title reveal">Things I've <span class="gradient-text">built</span></h2>
+      <div class="filter-row reveal" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" type="button">All projects</button>
+        <button class="filter-btn" data-filter="data" type="button">Data Analytics</button>
+        <button class="filter-btn" data-filter="ai" type="button">AI</button>
+        <button class="filter-btn" data-filter="web" type="button">Web / Blockchain</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="card project-card featured reveal" data-category="data ai web">
+          <p class="project-tag">⭐ Featured · Data Analytics</p>
+          <h3>FinSight AI — Personal Financial Analytics Dashboard</h3>
+          <p>An interactive finance dashboard that categorises transactions, tracks budgets, detects recurring subscriptions, and forecasts monthly expenses.</p>
+          <div class="metric-row">
+            <div><strong>463</strong><small>real INR transactions analysed</small></div>
+            <div><strong>6 · ₹5,166/mo</strong><small>subscriptions detected</small></div>
+            <div><strong>3/3</strong><small>test anomalies flagged</small></div>
+            <div><strong>19.1s → 240ms</strong><small>dashboard queries, 49k rows</small></div>
+          </div>
+          <div class="chips"><span>Python</span><span>SQL</span><span>PostgreSQL</span><span>Pandas</span><span>scikit-learn</span><span>Next.js</span></div>
+          <div class="project-links">
+            <a class="btn btn-primary btn-small" href="https://finsight-ai-wangzz.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+            <a class="btn btn-ghost btn-small" href="https://github.com/wangyalbhutia/finsight-ai" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-category="ai data">
+          <p class="project-tag">AI · Capabl India capstone</p>
+          <h3>Recruiter AI Agent — Resume-to-Job Matching</h3>
+          <p>A tool that reads resumes and job descriptions to match and shortlist suitable candidates accurately, using structured data retrieval.</p>
+          <div class="chips"><span>Python</span><span>RAG</span><span>LLM</span></div>
+        </article>
+
+        <article class="card project-card reveal" data-category="web">
+          <p class="project-tag">Web · Blockchain</p>
+          <h3>Online Voting System — Ethereum Blockchain</h3>
+          <p>A secure voting web app with an admin panel to manage candidates, track voting dates, and view results.</p>
+          <div class="chips"><span>Solidity</span><span>JavaScript</span><span>FastAPI</span><span>MySQL</span></div>
+          <div class="project-links">
+            <a class="btn btn-ghost btn-small" href="https://github.com/wangyalbhutia/online-voting-system" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section container" id="education">
+      <p class="eyebrow reveal">Education</p>
+      <h2 class="section-title reveal">My <span class="gradient-text">education</span></h2>
+      <div class="edu-grid">
+        <article class="card reveal">
+          <span class="date-pill">2023 – 2027</span>
+          <h3>B.E. in Computer Science and Engineering</h3>
+          <p>Excel Engineering College (Autonomous), Anna University<br />Komarapalayam, Tamil Nadu</p>
+          <p class="score">CGPA: <strong>7.67 / 10</strong></p>
+        </article>
+        <article class="card reveal">
+          <span class="date-pill">2023</span>
+          <h3>Higher Secondary (Class XII)</h3>
+          <p>Sir Tashi Namgyal Senior Secondary School, CBSE<br />Gangtok, Sikkim</p>
+          <p class="score">Percentage: <strong>80%</strong></p>
+        </article>
+        <article class="card reveal">
+          <span class="date-pill">2021</span>
+          <h3>Secondary (Class X)</h3>
+          <p>Daffodil's Home Secondary School, CBSE<br />Gangtok, Sikkim</p>
+          <p class="score">Percentage: <strong>87.6%</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section container" id="certifications">
+      <p class="eyebrow reveal">Certifications &amp; achievements</p>
+      <h2 class="section-title reveal">Credentials &amp; <span class="gradient-text">milestones</span></h2>
+      <div class="cert-grid">
+        <article class="card cert-card reveal"><span class="cert-icon">🤖</span><h3>Building AI Agents using n8n</h3><p>Capabl India — Agentic AI Saksham (Workshop) · Mar 2026</p></article>
+        <article class="card cert-card reveal"><span class="cert-icon">🏆</span><h3>Smart India Hackathon (SIH)</h3><p>Participant</p></article>
+        <article class="card cert-card reveal"><span class="cert-icon">🎤</span><h3>National Symposium Paper Presentation</h3><p>Coimbatore Institute of Technology (CIT)</p></article>
+        <article class="card cert-card reveal"><span class="cert-icon">🏭</span><h3>Industry 4.0 &amp; Industrial IoT</h3><p>SWAYAM NPTEL · Oct 2026</p></article>
+        <article class="card cert-card reveal"><span class="cert-icon">📈</span><h3>Data Analytics, BI &amp; GenAI</h3><p>L&amp;T EduTech Digital Badges — Business Intelligence, Generative AI, Data Mining, Data Warehousing, ETL · Apr 2026</p></article>
+        <article class="card cert-card reveal"><span class="cert-icon">🐍</span><h3>Fundamentals of Python</h3><p>Excel Engineering College (EEC)</p></article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="section-title reveal">Let's <span class="gradient-text">work together</span></h2>
+      <div class="contact-grid">
+        <div class="card reveal">
+          <h3>I'm seeking an entry-level Data Analyst role</h3>
+          <p>If you're hiring, collaborating, or just want to talk data — my inbox is open.</p>
+          <ul class="contact-list">
+            <li>✉️ <a href="mailto:wangyal.d.bhutia10@gmail.com">wangyal.d.bhutia10@gmail.com</a></li>
+            <li>💼 <a href="https://www.linkedin.com/in/wangyal-bhutia-9477762b8/" target="_blank" rel="noopener">linkedin.com/in/wangyal-bhutia-9477762b8</a></li>
+            <li>🐙 <a href="https://github.com/wangyalbhutia" target="_blank" rel="noopener">github.com/wangyalbhutia</a></li>
+            <li>📍 Gangtok, Sikkim, India</li>
+          </ul>
+          <a class="btn btn-ghost btn-small" href="resume.html">📄 View / print résumé (PDF)</a>
+        </div>
+        <form class="card contact-form reveal" id="contactForm">
+          <h3>Send me a message</h3>
+          <label>Your name<input type="text" id="cfName" placeholder="Your name" required /></label>
+          <label>Subject<input type="text" id="cfSubject" placeholder="Data Analyst opportunity" required /></label>
+          <label>Message<textarea id="cfMessage" rows="4" placeholder="Hi Wangyal, I saw your portfolio…" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Open in my email app →</button>
+          <small>This opens your email app addressed to me — nothing is stored on this site.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Wangyal Dorjee Bhutia · Data Analyst | Python, SQL &amp; Business Analytics</p>
+      <p><a href="https://github.com/wangyalbhutia" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/wangyal-bhutia-9477762b8/" target="_blank" rel="noopener">LinkedIn</a> · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
